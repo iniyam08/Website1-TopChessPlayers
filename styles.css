@@ -1,0 +1,220 @@
+body {
+  background-color: #ebe1d4;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  padding: 5px;
+  margin: 0 auto;
+}
+
+
+h1 {
+  text-align: center;
+  color: #5f2379;
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+h2, h4, h3 {
+  text-align: left;
+  color: #5A2A6E
+}
+
+.s { 
+  float: right; 
+  margin-top: 50px; 
+  margin-left: 20px; 
+  margin-right: 0; 
+  border-radius: 20px; 
+} 
+.s img { 
+  border-radius: 20px; 
+  border: 4px solid #6b409d; 
+}
+.topnav {
+  background-color: #5A2A6E;
+  overflow: hidden;
+}
+
+.topnav a {
+  float: left;
+  color: #F8F3ED;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: white;
+  color: #2E1A12;
+}
+
+
+.wow{ 
+  background-color: #6b409d; 
+  color:#f5e9e9; 
+  
+}
+
+.hi {
+  font-size: 20px;
+  text-align: center;
+  color:#410256;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.u{
+  text-align: left;
+  color:#410256;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.m{
+  text-align: center;
+  color:#410256;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.yay {
+  float: right;
+  margin-top: 50px;
+  margin-left: 20px;
+  border-radius: 20px;
+}
+.amaze{ 
+  display: flex; 
+  align-items:center; 
+  gap: 10px; 
+}
+.section-row {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.table-side {
+  flex: 1.5;
+  color: #5A2A6E;
+}
+
+.board {
+  flex: 1;
+  padding: 0;
+  margin: 0;
+  gap: 10px
+}
+
+.game-gif {
+  width: 100%;
+  height: 450px;
+  display: block;
+}
+
+.chess-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.yes {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.yes .board {
+  flex: 0 0 850px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.yes .board iframe {
+  width: 850px;
+  height: 650px;
+  border: none;
+  display: block;
+}
+
+.cool {
+  flex: 0 0 420px;
+  margin: 0;
+  color: #5A2A6E;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cool h4 {
+  font-size: 22px;
+  color: #5A2A6E
+}
+
+.cool li {
+  margin-bottom: 10px;
+}
+.cool ol {
+  margin-top: 0;
+  padding-left: 28px;
+}
+
+
+/* Achievements list (right side) */
+.smile {
+  flex: 1;
+  font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode p,
+.dark-mode td,
+.dark-mode th {
+  color: #f8eefc;
+}
+.dark-mode .cool{
+  color: #ffffff;
+}
+.dark-mode .topnav{
+  background-color: #ffffff;
+}
+.dark-mode .topnav a {
+  color: #410256;
+}
+.dark-mode a {
+  color: #f5e9e9;
+}
+.dark-mode {
+  background-color:#1a1024;
+}
+
+.bottom-buttons {
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.bottom-buttons button {
+  background-color: #7a3db8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 15px;
+}
+
+.bottom-buttons button:hover {
+  background-color: #a56de2;
+}
+
+.bottom-buttons img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+
+.bottom-buttons img:hover {
+opacity: 0.5;
+}
